@@ -2,9 +2,9 @@
 // @name         Eruda
 // @description  Simple userscript that loads eruda console.
 // @match        *://*/*?*loaderuda=1*
-// @version      2025-10-25
-// @namespace    https://pkuschool.yuque.com/tqpgmr
-// @require      https://pkuschool.yuque.com/r/resources/download/45398745
+// @version      2026-06-18
+// @namespace    https://github.com/54145a
+// @require      https://cdn.bootcdn.net/ajax/libs/eruda/3.4.3/eruda.min.js
 // @grant        none
 // ==/UserScript==
 (function () {
