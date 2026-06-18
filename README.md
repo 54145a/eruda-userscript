@@ -1,5 +1,5 @@
 # eruda-userscript
-Simple userscript to load eruda, for self use.
+Very simple&basic userscript to load eruda, for self use.
 
 ~**This project is no longer maintained.**~
 
