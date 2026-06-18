@@ -1,6 +1,8 @@
 # eruda-userscript
 Simple userscript to load eruda, for self use.
 
-学习机时代的遗产，用于在通过破解安装的Edge浏览器上加载Eruda。
+~**This project is no longer maintained.**~
 
-**This project is no longer maintained.**
+Update: This project was archived on Feb 23 and unarchived on June 18. Maintenance is now back!
+
+~学习机时代的遗产，用于在通过破解安装的Edge浏览器上加载Eruda。~
